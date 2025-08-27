@@ -13,11 +13,19 @@ html, body {
     display: grid;
     background-color: grey;
     grid-template-columns: 1fr 5fr;
-    grid-template-rows: 1fr 4fr;
+    grid-template-rows: 1fr 5fr;
 }
 .header {
     grid-column: 2 / 3;
     background-color: aqua;
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+}
+#top {
+    background-color: black;
+}
+#bottom {
+    background-color: white;
 }
 .sidebar {
     grid-column: 1 / 2;
