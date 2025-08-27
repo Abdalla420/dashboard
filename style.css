@@ -11,8 +11,8 @@ html, body {
     box-sizing: border-box;
     display: grid;
     background-color: grey;
-    grid-template-columns: 2;
-    grid-template-rows: 2;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: 1fr 4fr;
 }
 .header {
     grid-column: 2 / 3;
