@@ -36,9 +36,18 @@ html, body {
 #top {
     border: 2px solid gray;
     grid-row: 1 / 2;
+    display: grid;
+    grid-template-columns: 4fr 2fr;
+}
+#top > :first-child {
+    grid-column: 1 / 2;
+    display: grid;
+    align-items: center;
+    margin-left: 30px;
 }
 #top > form > div{
     width: 45rem;
+    transform: translate(0,-5px);
 }
 #top > form > div > :first-child {
     width: 1.5rem;
@@ -49,12 +58,45 @@ html, body {
     padding: 0rem 29rem 0rem 1rem;
     height: 1.7 rem;
     line-height: 1.7rem;
-    
     border: none;
     outline: none;
     background-color: #E2E8F0;
     border-radius: 20px;
     margin: 0;
+}
+#top > :last-child {
+    grid-column: 2 / 3;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    grid-template-columns: 0.5fr 0.5fr 1fr;
+}
+#top > :last-child, 
+#top > :last-child > div:nth-of-type(1),
+#top > :last-child > div:nth-of-type(2) 
+{
+    margin-bottom: 0;
+}
+#top > :last-child > div:nth-of-type(1) > svg {
+    width: 1.5rem;
+    transform: translate(20px);
+}
+#top > :last-child > div:nth-of-type(2) > svg {
+    width: 2.5rem;
+}
+#top > :last-child > div:nth-of-type(2) {
+    background-color: #1992D4;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    transform: translate(-20px);
+}
+#top > :last-child > span {
+    font-weight: bold;
+    transform: translate(-70px);
 }
 #bottom {
     grid-row: 2 / -1;
