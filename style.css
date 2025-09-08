@@ -28,15 +28,17 @@ html, body {
 }
 .header {
     grid-column: 2 / 3;
-    background-color: aqua;
+    background-color: #FFFFFF;
     display: grid;
-    grid-template-rows: 1fr 2fr;
+    grid-template-rows: 5fr 6fr;
 }
 #top {
-    background-color: black;
+    border: 2px solid gray;
+    grid-row: 1 / 2;
 }
 #bottom {
-    background-color: white;
+    grid-row: 2 / -1;
+    height: 100%;
 }
 .sidebar {
     grid-column: 1 / 2;
@@ -86,7 +88,7 @@ html, body {
     display: grid;
     gap: 70px;
     grid-template-columns: 1fr;
-    grid-template-rows: 6fr 3fr;
+    grid-template-rows: 6fr 4fr;
 }
 #firstOptions {
     background-color: black;
