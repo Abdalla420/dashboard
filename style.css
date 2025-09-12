@@ -14,6 +14,7 @@ html, body {
     box-sizing: border-box;
     font-family: "Roboto", Courier, monospace;
     --sidebar-color: white;
+    --margin-left: 30px;
 }
 .container {
     max-height: 100vh;
@@ -34,16 +35,16 @@ html, body {
     grid-template-rows: 5fr 6fr;
 }
 #top {
-    border: 2px solid gray;
     grid-row: 1 / 2;
     display: grid;
     grid-template-columns: 4fr 2fr;
+    grid-template-rows: 75px;
 }
 #top > :first-child {
     grid-column: 1 / 2;
     display: grid;
     align-items: center;
-    margin-left: 30px;
+    margin-left: var(--margin-left);
 }
 #top > form > div{
     width: 45rem;
@@ -54,7 +55,8 @@ html, body {
     margin-right: 20px;
     transform: translate(10px, 8px);
 }
-#top > form > div > :last-child, :last-child:focus {
+#top > form > div > :last-child,
+#top > form > div > :last-child:focus {
     padding: 0rem 29rem 0rem 1rem;
     height: 1.7 rem;
     line-height: 1.7rem;
@@ -101,6 +103,68 @@ html, body {
 #bottom {
     grid-row: 2 / -1;
     height: 100%;
+    display: grid;
+    grid-template-columns: 500px 700px;
+    grid-template-rows: 80px;
+    column-gap: 200px;
+    margin: 0;
+}
+.left-part {
+    display: grid;
+    grid-template-columns: 3rem 350px;
+    align-items: center;
+    margin-left: calc(var(--margin-left) + 15px);
+    grid-column: 1 / 2;
+}
+.left-part > div > svg{
+    width: 3rem;
+}
+.left-part > :first-child {
+    background-color: #1992D4;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+.left-part > :last-child {
+    margin: 0;
+    margin-left: 30px;
+}
+.left-part > :last-child > p {
+    font-weight: bold;
+    margin: 0;
+}
+.left-part > :last-child > h1 {
+    font-size: larger;
+    margin: 0;
+}
+.right-part {
+    grid-column: 2 / 3;
+    display: grid;
+    justify-items: center;
+}
+.right-part > div{
+    margin: 0;
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    gap: 20px;
+    align-items: center;
+    transform: translate();
+
+}
+.right-part > div > button,
+.right-part > div > button:active {
+    background-color: #1992D4;
+    border: none;
+    margin: 0;
+    color: white;  
+    font-weight: bold; 
+    font-size: medium;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-align: center;
 }
 .sidebar {
     grid-column: 1 / 2;
@@ -118,7 +182,8 @@ html, body {
     gap: 20px;
     align-items: center;
 }
-#sidebarContainer > :nth-child(1), :nth-child(2) {
+#sidebarContainer > :nth-child(1),
+#sidebarContainer > :nth-child(2) {
     margin-bottom: 35px;
 }
 #sidebarContainer > :nth-child(1){
