@@ -99,7 +99,7 @@ html, body {
     transform: translate(-20px);
 }
 #top > :last-child > span {
-    font-weight: bold;
+    font-weight: bolder;
     transform: translate(-70px);
 }
 #bottom {
@@ -140,7 +140,9 @@ html, body {
 }
 .left-part > :last-child > h1 {
     font-size: larger;
+    font-weight: 900;
     margin: 0;
+    margin-top: 2px;
 }
 .right-part {
     grid-column: 2 / 3;
