@@ -104,9 +104,9 @@ html, body {
     grid-row: 2 / -1;
     height: 100%;
     display: grid;
-    grid-template-columns: 500px 700px;
+    grid-template-columns: 500px 1fr;
     grid-template-rows: 80px;
-    column-gap: 200px;
+    column-gap: 430px;
     margin: 0;
 }
 .left-part {
@@ -151,8 +151,6 @@ html, body {
     grid-template-columns: 100px 100px 100px;
     gap: 20px;
     align-items: center;
-    transform: translate();
-
 }
 .right-part > div > button,
 .right-part > div > button:active {
