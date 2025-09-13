@@ -212,17 +212,10 @@ html, body {
     font-weight: bold;
 }
 .options {
-    background-color: lightgreen;
     display: grid;
     gap: 70px;
     grid-template-columns: 1fr;
     grid-template-rows: 6fr 4fr;
-}
-#firstOptions {
-    background-color: black;
-}
-#secondOptions {
-    background-color: white;
 }
 
 .main {
